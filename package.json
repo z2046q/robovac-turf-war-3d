@@ -1,0 +1,9 @@
+{
+  "name": "robovac-battle-3d",
+  "version": "2.0.0",
+  "description": "扫地机器人大作战 - 3D 多人在线联机 (1v1/2v2 WebSocket) & 单机人机跨端喷涂占地游戏",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

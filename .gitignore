@@ -1,0 +1,7 @@
+# Ignore user home dotfiles & runtime directories when workspace root is $HOME
+.*
+!.gitignore
+!.gcloudignore
+node_modules/
+*.log
+.DS_Store
